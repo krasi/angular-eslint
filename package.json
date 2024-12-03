@@ -15,7 +15,7 @@
     "url": "https://github.com/angular-eslint/angular-eslint/issues"
   },
   "scripts": {
-    "build": "nx run-many -t build",
+    "build": "node init && nx run-many -t build",
     "test": "nx run-many -t test",
     "e2e": "nx e2e e2e",
     "update-e2e-snapshots": "nx e2e e2e --updateSnapshot",
